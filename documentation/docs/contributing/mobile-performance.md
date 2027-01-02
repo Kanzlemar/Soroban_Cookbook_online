@@ -1,6 +1,6 @@
 # Mobile Performance
 
-Performance is monitored manually to ensure the Soroban Cookbook remains fast and accessible. We do not currently enforce automated Lighthouse budgets in CI.
+Performance is monitored to ensure the Soroban Cookbook remains fast and accessible. Automated Lighthouse budgets are enforced in CI via Lighthouse CI.
 
 ## How to check performance
 
